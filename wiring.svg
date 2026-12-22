@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="Arial,sans-serif" font-size="15" fill="#1f2328">
+<rect width="960" height="640" fill="#fff"/>
+<text x="30" y="36" font-size="21" font-weight="bold">1. Inverters to the Raspberry Pi (RS485)</text>
+<text x="30" y="60" fill="#b42318">AC and DC off before you open an inverter. You can often use the cable that went to the Solar-Log.</text>
+<g fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"><rect x="30" y="85" width="190" height="170" rx="8"/><rect x="290" y="85" width="190" height="170" rx="8"/><rect x="600" y="85" width="170" height="170" rx="8"/><rect x="830" y="120" width="100" height="100" rx="8"/></g>
+<g font-weight="bold"><text x="45" y="110">Inverter 2 (last)</text><text x="305" y="110">Inverter 1</text><text x="615" y="110">USB RS485 adapter</text><text x="845" y="155">Raspberry</text><text x="845" y="175">Pi</text></g>
+<g><text x="45" y="145">2: Data+</text><text x="45" y="185">7: Data-</text><text x="45" y="225">5: GND</text><text x="45" y="247" font-size="12">jumper A on (termination)</text><text x="305" y="145">2: Data+</text><text x="305" y="185">7: Data-</text><text x="305" y="225">5: GND</text><text x="305" y="247" font-size="12">jumper A off</text><text x="615" y="145">A+</text><text x="615" y="185">B-</text><text x="615" y="225">GND</text></g>
+<g fill="none" stroke-width="3"><path d="M220 140H290M480 140H600" stroke="#cf222e"/><path d="M220 180H290M480 180H600" stroke="#0969da"/><path d="M220 220H290M480 220H600" stroke="#1f2328"/><path d="M770 170H830" stroke="#57606a" stroke-width="8"/></g>
+<text x="783" y="155" font-size="13">USB</text>
+<g font-size="13"><text x="30" y="282">Terminal numbers of the SMA RS485 module, from the SMA cabling guide. Data+ and Data- share one twisted pair.</text><text x="30" y="302">Only one device may ask the questions: disconnect the Solar-Log from this cable.</text></g>
+<path d="M30 325H930" stroke="#d0d7de"/>
+<text x="30" y="362" font-size="21" font-weight="bold">2. OLED screen to the Raspberry Pi (I2C, optional)</text>
+<text x="30" y="386" fill="#b42318">Power off the Pi first. Use 3.3 V (pin 1), not 5 V (pin 2).</text>
+<g fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"><rect x="30" y="410" width="250" height="180" rx="8"/><rect x="560" y="410" width="370" height="180" rx="8"/></g>
+<text x="45" y="435" font-weight="bold">2.23" OLED, SSD1305, I2C</text><text x="575" y="435" font-weight="bold">Raspberry Pi header</text>
+<g><text x="225" y="467">VCC</text><text x="225" y="502">SDA</text><text x="225" y="537">SCL</text><text x="225" y="572">GND</text><text x="575" y="467">Pin 1: 3.3 V</text><text x="575" y="502">Pin 3: SDA (GPIO2)</text><text x="575" y="537">Pin 5: SCL (GPIO3)</text><text x="575" y="572">Pin 9: GND</text></g>
+<g fill="none" stroke-width="3"><path d="M280 462H560" stroke="#cf222e"/><path d="M280 497H560" stroke="#0969da"/><path d="M280 532H560" stroke="#9a6700"/><path d="M280 567H560" stroke="#1f2328"/></g>
+<g stroke="#57606a" font-size="11" text-anchor="middle"><g fill="#fff"><circle cx="820" cy="448" r="10"/><circle cx="850" cy="448" r="10"/><circle cx="850" cy="476" r="10"/><circle cx="850" cy="504" r="10"/><circle cx="820" cy="532" r="10"/><circle cx="850" cy="532" r="10"/><circle cx="850" cy="560" r="10"/></g><circle cx="820" cy="448" r="10" fill="#ffc9c9"/><circle cx="820" cy="476" r="10" fill="#c8e1ff"/><circle cx="820" cy="504" r="10" fill="#f5e0a3"/><circle cx="820" cy="560" r="10" fill="#c9ced6"/>
+<g stroke="none"><text x="820" y="452">1</text><text x="850" y="452">2</text><text x="820" y="480">3</text><text x="850" y="480">4</text><text x="820" y="508">5</text><text x="850" y="508">6</text><text x="820" y="536">7</text><text x="850" y="536">8</text><text x="820" y="564">9</text><text x="850" y="564">10</text></g></g>
+<text x="30" y="618" font-size="13">The order of the pins differs per OLED module: go by the letters on the board, not by the position.</text>
+</svg>

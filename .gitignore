@@ -1,0 +1,3 @@
+# Your own settings contain a password: never commit them
+sma-bridge.conf
+__pycache__/

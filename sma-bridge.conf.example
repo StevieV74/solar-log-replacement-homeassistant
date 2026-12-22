@@ -1,0 +1,50 @@
+# ============================================================
+# Settings for sma-bridge
+# Copy this file to sma-bridge.conf and change the lines marked FILL IN.
+# After the installation the file lives in /etc/sma-bridge/sma-bridge.conf
+# ============================================================
+
+# --- MQTT broker (for example the Mosquitto add-on) ----------
+# FILL IN: IP address or host name of your MQTT broker
+MQTT_HOST=FILL_IN_BROKER_ADDRESS
+MQTT_PORT=1883
+# FILL IN: user and password for MQTT
+MQTT_USER=FILL_IN_MQTT_USER
+MQTT_PASSWORD=FILL_IN_MQTT_PASSWORD
+
+# --- Inverters -----------------------------------------------
+# FILL IN: number of SMA inverters on the RS485 cable
+INVERTER_COUNT=2
+# How often to read them, in seconds (minimum 15)
+UPDATE_INTERVAL=30
+# auto = find the USB adapter, or for example /dev/ttyUSB0
+SERIAL_DEVICE=auto
+
+# Optional: a name per serial number. You see the serial numbers in
+# Home Assistant after the first start. Example with made-up numbers:
+# INVERTER_NAMES=1234567890:SMA SB 3300, 1234567891:SMA SB 1700
+INVERTER_NAMES=
+
+# --- Advanced, normally leave as is --------------------------
+TOPIC_PREFIX=sma
+DISCOVERY_PREFIX=homeassistant
+# Seconds without data before an inverter counts as offline (0 W)
+OFFLINE_AFTER=180
+
+# --- Optional OLED screen ------------------------------------
+# auto tries 0x3c and 0x3d
+OLED_ADDRESS=auto
+# 0-255
+OLED_CONTRAST=128
+# yes = picture upside down
+OLED_FLIP=no
+# Frame cut off on the left or right in the test picture? Try 0 or 2
+OLED_XOFFSET=4
+# Empty pixels left and right, handy when the housing covers the edge
+OLED_MARGIN=11
+OLED_PAGE_SECONDS=5
+# Screen on and off (the same time twice = always on)
+OLED_ON=07:00
+OLED_OFF=23:00
+# Short names on the screen, same format as INVERTER_NAMES
+OLED_LABELS=

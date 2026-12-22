@@ -1,0 +1,13 @@
+[Unit]
+Description=OLED screen with live SMA solar production
+Wants=network-online.target
+After=network-online.target sma-ha-bridge.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -u /opt/sma-bridge/sma_oled.py run
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

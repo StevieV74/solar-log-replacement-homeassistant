@@ -1,0 +1,14 @@
+[Unit]
+Description=SMA to Home Assistant (MQTT discovery, totals, 0 W at night)
+Wants=network-online.target
+After=network-online.target yasdi2mqtt.service
+StartLimitIntervalSec=0
+
+[Service]
+StateDirectory=sma-bridge
+ExecStart=/usr/bin/python3 -u /opt/sma-bridge/sma_bridge.py run
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

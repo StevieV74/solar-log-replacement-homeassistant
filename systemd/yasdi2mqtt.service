@@ -1,0 +1,15 @@
+[Unit]
+Description=SMA Sunny Boy RS485 (YASDI) to MQTT
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+StateDirectory=sma-bridge
+WorkingDirectory=/var/lib/sma-bridge
+ExecStart=/usr/bin/python3 /opt/sma-bridge/sma_bridge.py exec-yasdi2mqtt
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

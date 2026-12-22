@@ -2,6 +2,8 @@
 
 My Solar-Log 500 stopped working, but the SMA Sunny Boys behind it were fine. An old Raspberry Pi now reads them over the same RS485 cable and sends everything to Home Assistant by MQTT. A small OLED shows the production, in the housing of the old Solar-Log.
 
+<img src="images/screen.jpg" width="420" alt="The old Solar-Log 500 housing with the new OLED showing the total production">
+
 The hard part, talking to the inverters, is done by SMA's own YASDI library and [yasdi2mqtt](https://github.com/pkwagner/yasdi2mqtt) by Paul Wagner. This repository adds:
 
 - **Home Assistant discovery.** Every inverter becomes a device by itself, plus one device with the totals.
@@ -67,6 +69,10 @@ The terminal numbers come from the [SMA RS485 cabling guide](https://files.sma.d
 | SDA | Pin 3 |
 | SCL | Pin 5 |
 | GND | Pin 9 |
+
+The screen switches between these pages: power now and energy today, power per inverter, and the total. The photos show my own Dutch version, the files here show English texts.
+
+![Three pages of the OLED screen](images/screen-pages.jpg)
 
 ## Installation
 
@@ -160,11 +166,10 @@ I first tried to reuse the original Solar-Log display. I did not get it to work,
 ## Photos
 
 <!-- Add photos to the images folder (see images/README.md), then remove the comment marks:
-![The screen in the Solar-Log housing](images/screen.jpg)
 ![Inside the housing](images/inside.jpg)
 ![The RS485 adapter](images/rs485-adapter.jpg)
 -->
-Photos will follow.
+Photos of the inside will follow.
 
 ## Support
 
